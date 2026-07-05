@@ -1,0 +1,7 @@
+# Force LF line endings for shell scripts so they run on Linux even when
+# the repo is cloned on Windows with autocrlf=true.
+*.sh          text eol=lf
+*.tmpl        text eol=lf
+Caddyfile*    text eol=lf
+LICENSE       text eol=lf
+.gitignore    text eol=lf

@@ -1,0 +1,14 @@
+# local test artifacts
+*.log
+/tmp/
+/dist/
+
+# editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
